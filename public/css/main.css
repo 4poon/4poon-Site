@@ -1,0 +1,216 @@
+/* ============================================
+   ГЛОБАЛЬНЫЕ СТИЛИ И ФОНЫ
+   ============================================ */
+body {
+    background-color: #212529;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.bg-custom-body-color {
+    background-color: #212529;
+}
+
+/* ============================================
+   ЛОГОТИП
+   ============================================ */
+.logo-wrapper {
+    letter-spacing: -0.5px;
+}
+.logo-frog {
+    color: #007514;
+    text-shadow: 1px 1px 0px rgba(0,0,0,0.05);
+}
+.logo-sait {
+    background: linear-gradient(135deg, #ffc107 0%, #ffb300 100%);
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    color: black;
+}
+.logo-sait:hover {
+    transform: scale(1.02);
+}
+
+/* ============================================
+   ХЛЕБНЫЕ КРОШКИ (BREADCRUMB)
+   ============================================ */
+.custom-breadcrumb {
+    --breadcrumb-link-color: #ffffff;
+    --breadcrumb-link-hover: #ffc107db;
+    --breadcrumb-active-color: #a6a6a6;
+    --breadcrumb-divider-color: #ffc107;
+}
+.custom-breadcrumb .breadcrumb-item a {
+    color: var(--breadcrumb-link-color);
+    text-decoration: none;
+}
+.custom-breadcrumb .breadcrumb-item a:hover {
+    color: var(--breadcrumb-link-hover);
+    text-decoration: underline;
+}
+.custom-breadcrumb .breadcrumb-item.active {
+    color: var(--breadcrumb-active-color);
+}
+.custom-breadcrumb .breadcrumb-item + .breadcrumb-item::before {
+    color: var(--breadcrumb-divider-color);
+}
+
+/* ============================================
+   ЗАКРУГЛЕНИЯ
+   ============================================ */
+.rounded-bottom-left {
+    border-bottom-left-radius: 1rem;
+}
+.rounded-bottom-right {
+    border-bottom-right-radius: 1rem;
+}
+.rounded-bottom-left1 {
+    border-bottom-left-radius: 2rem;
+}
+.rounded-bottom-right1 {
+    border-bottom-right-radius: 2rem;
+}
+.rounded-bottom-3 {
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+
+/* ============================================
+   ЦВЕТА ТЕКСТА
+   ============================================ */
+.text-custom-Salt,
+.text-custom-navigation,
+.text-custom-navigation1,
+.text-custom-enddown {
+    color: #ffffff;
+}
+.text-custom-info {
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    padding-top: 10px;
+}
+.text-custom-mainPage {
+    color: #ffffffdb;
+}
+
+/* ============================================
+   ФОНОВЫЕ ЦВЕТА
+   ============================================ */
+.bg-custom-white,
+.bg-custom-info,
+.bg-custom-info1 {
+    background-color: #000000;
+}
+.bg-custom-background-site-img {
+    background-color: #1e1e1e;
+}
+.bg-custom-enddown {
+    background-color: #000000;
+}
+
+/* ============================================
+   СТИЛИ ДЛЯ ОСНОВНОГО КОНТЕНТА (ОБЩИЕ)
+   ============================================ */
+.footer-link {
+    color: #848484 !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease-in-out;
+}
+.footer-link:hover {
+    color: #ffffffcb !important;
+    text-decoration: underline !important;
+}
+.bootstrap-highlight {
+    color: #712cf9;
+}
+
+/* ============================================
+   АНИМИРОВАННОЕ ПОДЧЁРКИВАНИЕ
+   ============================================ */
+.animated-underline {
+    position: relative;
+    display: inline-block;
+    text-decoration: none !important;
+    transition: color 0.3s ease-in-out;
+}
+.animated-underline::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -2px;
+    left: 0;
+    background-color: currentColor;
+    transition: width 0.3s ease-in-out, background-color 0.3s ease-in-out;
+}
+.animated-underline:hover {
+    color: #ffc107 !important;
+}
+.animated-underline:hover::after {
+    width: 100%;
+    background-color: #ffc107;
+}
+
+/* ============================================
+   КНОПКА "НАВЕРХ"
+   ============================================ */
+#scrollToTopBtn {
+    position: fixed;
+    bottom: 30px;
+    right: 20px;
+    z-index: 99;
+    font-size: 22px;
+    border: none;
+    outline: none;
+    background-color: #000000;
+    color: #ffc107;
+    cursor: pointer;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border-radius: 50%;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    text-align: center;
+    line-height: 40px;
+    outline: 1px solid #ffc107;
+    outline-offset: 1px;
+}
+#scrollToTopBtn:hover {
+    background-color: #ffc10758;
+}
+#scrollToTopBtn.show {
+    display: block;
+    opacity: 1;
+}
+
+/* ============================================
+   КНОПКИ .btn-dark И БУРГЕР (ОБЩИЕ)
+   ============================================ */
+.btn-dark {
+    background-color: #212529 !important;
+    color: #fff !important;
+    border-color: #212529 !important;
+}
+.btn-dark:hover {
+    background-color: #424649 !important;
+    color: #fff !important;
+}
+.btn-outline-light {
+    color: #fff;
+    border-color: #fff;
+}
+.btn-outline-light:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+/* ============================================
+   КАРТОЧКИ .bg-dark (ОБЩИЙ БАЗОВЫЙ СТИЛЬ)
+   ============================================ */
+.bg-dark,
+.bg-dark.p-2.rounded-3 {
+    background-color: rgb(30, 30, 30) !important;
+    color: #ffffffdb;
+}

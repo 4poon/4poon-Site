@@ -1,0 +1,18 @@
+/* ============================================
+   СПЕЦИФИЧНЫЕ СТИЛИ ДЛЯ index.html
+   ============================================ */
+@media (min-width: 992px) {
+    .custom-side-padding {
+        padding-left: 5% !important;
+        padding-right: 5% !important;
+    }
+}
+@media (max-width: 991.98px) {
+    .custom-side-padding {
+        padding-left: 0px !important;
+        padding-right: 0px !important;
+    }
+    .bg-dark .row img {
+        border-radius: 0 !important;
+    }
+}

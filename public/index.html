@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Главная</title>
+    <!-- Bootstrap CSS -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/bootstrap.min.css" rel="stylesheet">
+    <link href="/css/main.css" rel="stylesheet">
+    <link href="/css/index.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body class="bg-custom-body-color">
+
+    <!-- ========== Верхнее меню ========== -->
+    <div class="container-fluid">
+        <div class="row text-center justify-content-center">
+            <div class="col bg-custom-white text-custom-Salt pt-3 pb-2">
+                <a href="index.html" class="text-reset text-decoration-none">
+                    <div class="logo-wrapper d-inline-flex align-items-baseline gap-2">
+                        <span class="logo-frog fw-bold display-6">Frog</span>
+                        <span class="logo-sait badge bg-warning fs-3 fw-semibold px-3 py-2 rounded-4 shadow-sm">sait</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== Нижнее меню с адаптацией (бургер) ========== -->
+    <div class="container">
+        <!-- Десктопная версия -->
+        <div class="row text-center justify-content-center d-none d-lg-flex">
+            <div class="col-4 bg-custom-info1 text-custom-navigation1 rounded-bottom-left1">
+                <nav aria-label="breadcrumb">
+                    <ul class="breadcrumb custom-breadcrumb">
+                        <li class="breadcrumb-item active custom-breadcrumb-active">Главная</li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="col-4 bg-custom-info text-custom-info text-custom-navigation">
+                <div class="btn-group w-100 mb-2" role="group">
+                    <button class="btn btn-dark flex-fill" onclick="location.href='info.html'">О нас</button>
+                    <button class="btn btn-dark flex-fill" onclick="location.href='main.html'">Таблица</button>
+                    <button class="btn btn-dark flex-fill" onclick="location.href='/AiHub.html'">Ai Hub</button>
+                </div>
+            </div>
+            <div class="col-4 bg-custom-info1 rounded-bottom-right1"></div>
+        </div>
+
+        <!-- Мобильная версия -->
+        <div class="row d-lg-none">
+            <div class="col-12 bg-custom-info1 text-custom-navigation1 rounded-top-left1 rounded-top-right1">
+                <nav aria-label="breadcrumb">
+                    <ul class="breadcrumb custom-breadcrumb justify-content-center mb-0">
+                        <li class="breadcrumb-item active custom-breadcrumb-active">Главная</li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="col-12 bg-custom-info text-center py-2 rounded-bottom-left1 rounded-bottom-right1">
+                <button id="burgerBtn" class="btn btn-outline-light" style="font-size: 1.8rem; padding: 0.2rem 1rem;">☰</button>
+            </div>
+            <div class="d-flex justify-content-center">
+                <div id="burgerMenu" class="col-11 bg-custom-info rounded-bottom-3" style="display: none;">
+                    <div class="d-flex flex-column gap-2 p-3">
+                        <button class="btn btn-dark w-100" onclick="location.href='info.html'">О нас</button>
+                        <button class="btn btn-dark w-100" onclick="location.href='main.html'">Таблица</button>
+                        <button class="btn btn-dark flex-fill" onclick="location.href='/AiHub.html'">Ai Hub</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======= Наполнение сайта ======= -->
+    <div class="custom-side-padding">
+        <div class="bg-dark rounded-3" style="margin-top: 5px;">
+            <div class="row g-0 align-items-stretch">
+                <div class="col-12 col-lg-6">
+                    <img src="imgs/work.webp" class="img-fluid w-100 h-100 object-fit-cover" alt="Описание фото" style="object-fit: cover; min-height: 250px; border-radius: 0.5rem 0 0 0.5rem;">
+                </div>
+                <div class="col-12 col-lg-6 bg-custom-background-site-img p-4 p-lg-5 d-flex flex-column justify-content-center text-custom-mainPage">
+                    <h1>Прохождение практики в <a href="https://web-command.ru" target="_blank"><img src="https://web-command.ru/assets/img/logo1.svg" alt="Logo" class="img-fluid"></a></h1>
+                    <p>Здесь я научился разрабатывать веб сайты, что такое SEO где и как он используется, и на сколько полезны сайты для коменческого пользователя</p>
+                </div>
+            </div>
+        </div>
+        <div class="bg-dark rounded-3">
+            <div class="row g-0 align-items-stretch">
+                <div class="col-12 col-lg-6 bg-custom-background-site-img p-4 p-lg-5 d-flex flex-column justify-content-center text-custom-mainPage">
+                    <h2>Разработка и с чего начиналось</h2>
+                    <p>Изучение языка разметки HTML и его синтаксис, после чего приступил к изучению <b class="bootstrap-highlight">Bootstrap</b></p>
+                    <p>Что такое <b class="bootstrap-highlight">Bootstrap</b>? это популярный бесплатный HTML, CSS и JavaScript фреймворк...</p>
+                    <p><b class="bootstrap-highlight">Bootstrap</b> — это готовый набор стилей и компонентов...</p>
+                </div>
+                <div class="col-12 col-lg-6">
+                    <img src="imgs/programong.webp" class="img-fluid w-100 h-100 object-fit-cover" alt="Описание фото" style="object-fit: cover; min-height: 250px; border-radius: 0 0.5rem 0.5rem 0;">
+                </div>
+            </div>
+        </div>
+        <div class="bg-dark rounded-3">
+            <div class="row g-0 align-items-stretch">
+                <div class="col-12 col-lg-6">
+                    <img src="imgs/SEO.webp" class="img-fluid w-100 h-100 object-fit-cover" alt="Описание фото" style="object-fit: cover; min-height: 250px; border-radius: 0.5rem 0 0 0.5rem;">
+                </div>
+                <div class="col-12 col-lg-6 bg-custom-background-site-img p-4 p-lg-5 d-flex flex-column justify-content-center text-custom-mainPage">
+                    <h2>Что такое <b>SEO? (Search Engine Optimization) какая его польза для сайта и комерческого пользователя</b></h2>
+                    <p>Бесплатный трафик — люди находят сайт сами по запросам...</p>
+                    <p>Простыми словами: SEO помогает, чтобы когда человек ищет «купить пиццу» или «ремонт iPhone» — ваш сайт был одним из первых.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--=====Подвал=======-->
+    <div class="container-fluid pt-5 pb-0 mb-1">
+        <div class="row text-center justify-content-center bg-custom-enddown text-custom-enddown">
+            <div class="bg-custom-background-site-img col-lg-3 col-12 d-flex flex-column justify-content-center align-items-center">
+                <div class="p-2"><a href="index.html" class="text-reset text-decoration-none animated-underline">Главная</a></div>
+                <div class="p-2"><a href="main.html" class="text-reset text-decoration-none animated-underline">О нас</a></div>
+            </div>
+            <div class="col-lg-3 col-12 bg-custom-background-site-img">
+                <a href="index.html" class="logo-link">
+                    <div class="logo-wrapper d-inline-flex align-items-baseline gap-2 p-4">
+                        <span class="logo-frog fw-bold display-6">Frog</span>
+                        <span class="logo-sait badge bg-warning fs-3 fw-semibold px-3 py-2 rounded-4 shadow-sm">sait</span>
+                    </div>
+                </a>
+            </div>
+            <div class="bg-custom-background-site-img col-lg-3 col-12 text-center">
+                <div><a href="https://t.me/Zamozhnoe" class="text-reset text-decoration-none animated-underline d-inline-block"><i class="bi bi-telegram" style="font-size: 1.2rem;"></i> Телеграм</a></div>
+                <div><a href="tel:+79498394876" class="text-reset text-decoration-none animated-underline d-inline-block"><i class="bi bi-telephone"></i> +7(949)839-48-76</a></div>
+                <div><a href="mailto:andreyprosagirov@gmail.com" class="text-reset text-decoration-none animated-underline d-inline-block"><i class="bi bi-envelope"></i> andreyprosagirov@gmail.com</a></div>
+                <div><a href="https://yandex.ru/maps/?text=Мариуполь" target="_blank" class="text-reset text-decoration-none animated-underline d-inline-block"><i class="bi bi-geo-alt"></i> г. Мариуполь</a></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.js"></script>
+
+    <!-- Бургер меню -->
+    <script>
+        const burgerBtn = document.getElementById('burgerBtn');
+        const burgerMenu = document.getElementById('burgerMenu');
+        if (burgerBtn) {
+            burgerBtn.addEventListener('click', () => {
+                burgerMenu.style.display = burgerMenu.style.display === 'block' ? 'none' : 'block';
+            });
+        }
+    </script>
+
+    <!-- Кнопка наверх -->
+    <button id="scrollToTopBtn" title="Наверх">↑</button>
+    <script>
+        let mybutton = document.getElementById("scrollToTopBtn");
+        if (mybutton) {
+            window.onscroll = function() {
+                if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200)
+                    mybutton.classList.add("show");
+                else
+                    mybutton.classList.remove("show");
+            };
+            mybutton.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+        }
+    </script>
+</body>
+</html>

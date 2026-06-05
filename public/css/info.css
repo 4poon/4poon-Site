@@ -1,0 +1,8 @@
+/* ============================================
+   КОНТАКТНАЯ КАРТОЧКА (info.html)
+   ============================================ */
+.bg-custom-infocontact {
+    background-color: #2c2c2c;
+    border-radius: 0.75rem;
+    padding: 1rem;
+}

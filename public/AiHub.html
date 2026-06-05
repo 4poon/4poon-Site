@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Чат с ИИ (Ollama + Qwen2.5)</title>
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/main.css" rel="stylesheet">
+    <link href="css/AiHub.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        /* Скрываем старый индикатор, теперь он будет в плейсхолдере */
+        .typing-indicator {
+            display: none;
+        }
+        /* Небольшой визуальный фикс для заблокированного поля */
+        #userInput:disabled {
+            background-color: #2e2e2e !important;
+            opacity: 0.7;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body class="bg-custom-body-color d-flex flex-column min-vh-100">
+
+    <!-- Верхнее меню -->
+    <div class="container-fluid">
+        <div class="row text-center justify-content-center">
+            <div class="col bg-custom-white text-custom-Salt pt-3 pb-2">
+                <a href="index.html" class="text-reset text-decoration-none">
+                    <div class="logo-wrapper d-inline-flex align-items-baseline gap-2">
+                        <span class="logo-frog fw-bold display-6">Frog</span>
+                        <span class="logo-sait badge bg-warning fs-3 fw-semibold px-3 py-2 rounded-4 shadow-sm">sait</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Хлебные крошки -->
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6 bg-custom-info1 text-custom-navigation1 rounded-bottom-left rounded-bottom-right">
+                <nav aria-label="breadcrumb">
+                    <ul class="breadcrumb custom-breadcrumb justify-content-center mb-0">
+                        <li class="breadcrumb-item"><a href="index.html">Главная</a></li>
+                        <li class="breadcrumb-item active" aria-current="page">Ai Hub</li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+        <!--Кнопки в хабе-->
+    <div class="container p-3 col-12 col-md-8 col-lg-6 ">
+        <div class="bg-customcolor-hub">
+
+            <div class="text-center color-text-hub p-1 pb-1">
+                ИИ модели для использования на сайте
+            </div>
+
+            <div class="row justify-content-center align-items-center pb-4">
+                <div class="col-auto">
+                    <button class="btn aiHubButton" onclick="location.href='/ai.html'">Ollama + Qwen2.5</button>
+                </div>
+                <div class="col-auto">
+                    <button class="btn aiHubButton" onclick="location.href='/index.html'">Отсуцтвует</button>
+                </div>
+                <div class="col-auto">
+                    <button class="btn aiHubButton" onclick="location.href='/index.html'">Отсуцтвует</button>
+                </div>
+            </div> <!--кнопки-->
+
+        </div>   <!--задний фон кнопок-->
+    </div> <!--контейнер-->
+
+    <!--=====Подвал дочерний=======-->
+        <!-- Верхнее меню -->
+        <div class="container-fluid">...</div>
+
+        <!-- Хлебные крошки -->
+        <div class="container">...</div>
+
+        <!-- Основной контент (чат) – обёрнут в main с flex-grow-1 -->
+        <main class="flex-grow-1">
+            <div class="container py-2">
+                <div class="chat-wrapper">...</div>
+            </div>
+        </main>
+
+        <!-- Подвал – добавлен класс mt-auto -->
+        <div class="container-fluid pt-5 pb-0 mb-1 mt-auto">
+            <div class="row text-center justify-content-center bg-custom-enddown text-custom-enddown">
+                <!-- левая колонка -->
+                <div class="bg-custom-background-site-img col-lg-3 col-12 d-flex flex-column justify-content-center align-items-center">
+                    <div class="p-2"><a href="index.html" class="text-reset text-decoration-none animated-underline">Главная</a></div>
+                    <div class="p-2"><a href="main.html" class="text-reset text-decoration-none animated-underline">О нас</a></div>
+                </div>
+                <!-- центр логотип -->
+                <div class="col-lg-3 col-12 bg-custom-background-site-img">
+                    <a href="index.html" class="logo-link">
+                        <div class="logo-wrapper d-inline-flex align-items-baseline gap-2 p-4">
+                            <span class="logo-frog fw-bold display-6">Frog</span>
+                            <span class="logo-sait badge bg-warning fs-3 fw-semibold px-3 py-2 rounded-4 shadow-sm">sait</span>
+                        </div>
+                    </a>
+                </div>
+                <!-- правая колонка -->
+                <div class="bg-custom-background-site-img col-lg-3 col-12 text-center">
+                    <div><a href="https://t.me/Zamozhnoe" class="text-reset text-decoration-none animated-underline d-inline-block"><i class="bi bi-telegram"></i> Телеграм</a></div>
+                    <div><a href="tel:+79498394876" class="text-reset text-decoration-none animated-underline d-inline-block"><i class="bi bi-telephone"></i> +7(949)839-48-76</a></div>
+                    <div><a href="mailto:andreyprosagirov@gmail.com" class="text-reset text-decoration-none animated-underline d-inline-block"><i class="bi bi-envelope"></i> andreyprosagirov@gmail.com</a></div>
+                    <div><a href="https://yandex.ru/maps/?text=Мариуполь" target="_blank" rel="noopener noreferrer" class="text-reset text-decoration-none animated-underline d-inline-block"><i class="bi bi-geo-alt"></i> г. Мариуполь</a></div>
+                </div>
+            </div>
+        </div>
+</body>
+</html>

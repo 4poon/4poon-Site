@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Если у .container или .container-fluid есть лишние отступы */
+main.container,
+main.container-fluid {
+    flex: 1 0 auto;
+}
+/*.bg-color-hubButons{
+    background-color: blue;
+}*/
+.aiHubButton {
+    background-color: #476b8f;
+    color: #fff;
+    border: 1px solid #212529;
+    border-radius: 0.375rem;  /* стандартный радиус Bootstrap */
+    padding: 0.375rem 0.75rem;
+    transition: all 0.2s ease;
+}
+
+.aiHubButton:hover {
+    background-color: #424649;
+    color: #fff;
+    border-color: #212529;
+}
+
+.bg-customcolor-hub{
+    background-color: #1e1e1e;
+    border-radius: 15px;
+}
+.color-text-hub{
+    color: white;
+}

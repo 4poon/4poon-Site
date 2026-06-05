@@ -1,0 +1,7 @@
+/usr/share/nginx/html
+
+cd C:\Users\GIGABYTE\Desktop\www\bootstrap.5.3
+npm start
+
+cd C:\Users\GIGABYTE\Desktop\www\bootstrap.5.3
+.\cloudflared-windows-amd64.exe tunnel --url http://localhost:3000 --protocol http2
